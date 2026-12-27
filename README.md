@@ -1,5 +1,7 @@
 # 🛒 Flink Grocery Sales Dashboard — Power BI
 
+A project by [Miril Kikani](https://www.mirilkikani.com)
+
 > **"Fast Groceries. Faster Insights."**  
 > An interactive Power BI dashboard analyzing sales performance across Flink grocery outlets in Europe (2011–2022).
 
