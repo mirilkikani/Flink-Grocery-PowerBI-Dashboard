@@ -61,7 +61,7 @@ flink-grocery-powerbi/
 | 💰 Total Sales | **€ 1.20M** |
 | 📦 Total Items | **8,523** |
 | 📈 Average Sales | **€ 141** |
-| ⭐ Average Rating | **3.9** |
+| ⭐ Average Rating | **3.97** |
 
 ---
 
