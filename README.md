@@ -68,9 +68,9 @@ flink-grocery-powerbi/
 - **Supermarket Type 1** dominates with **€ 0.79M** in total sales across 5,577 items — by far the highest-performing outlet type.
 - **Fruits & Vegetables** and **Snack Foods** are the top-selling item categories, each contributing **~€ 0.18M**.
 - **Tier 3** locations lead outlet sales with **€ 472K**, followed by Tier 2 (€ 393K) and Tier 1 (€ 336K).
-- **High-size outlets** generate the most revenue among outlet size segments (**€ 677K**).
+- **Small outlets** show the most sales in the dashboard (**€ 677K**), ahead of Medium (€ 393K) and High (€ 132K). Three outlets (OUT010, OUT017, OUT045) are listed with more than one size in the Excel file, and the dashboard uses one size for each outlet. Counted row by row, **Medium** leads with € 508K, ahead of Small (€ 445K) and High (€ 249K).
 - Sales peaked around **2018** (€ 205K) based on outlet establishment year trends, with a dip before recovering toward 2022.
-- **Regular fat content** products account for **€ 776K** vs **€ 425K** for Low Fat items.
+- **Low Fat** products account for **€ 776K** vs **€ 425K** for Regular items.
 
 ---
 
